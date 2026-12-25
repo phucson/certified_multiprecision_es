@@ -1,0 +1,2 @@
+All 30 numerical intervals overlap across the two formulations within 1e-6.
+Largest absolute gap 0.000970424801401748

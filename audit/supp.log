@@ -1,0 +1,12 @@
+Example 3.1: lower corner strictly suboptimal in 1329 of 6000 partial reveals and 0 of 3000 binary reveals
+Example 3.1            instances=  6000 violations=0
+Theorem 3.2            instances= 20000 violations=0
+Lemma 4.1              instances= 20000 violations=0
+Theorem 4.2            instances=   525 violations=0
+Proposition 4.4(i)     instances=  3000 violations=0
+Proposition 6.2        instances=  5000 violations=0
+Section 6 (LT-MIOA)    instances=   374 violations=0
+{'m': 10, 'uniform_work': 147858, 'two_parameter_work': 145131, 'ratio': 0.982, 'nu': 0.2436, 'max_width': 0.3074}
+{'m': 50, 'uniform_work': 147858, 'two_parameter_work': 126505, 'ratio': 0.856, 'nu': 0.2296, 'max_width': 0.5503}
+{'m': 200, 'uniform_work': 147858, 'two_parameter_work': 88720, 'ratio': 0.6, 'nu': 0.2073, 'max_width': 0.9833}
+{'m': 1000, 'uniform_work': 147858, 'two_parameter_work': 31402, 'ratio': 0.212, 'nu': 0.0, 'max_width': 2.3769}

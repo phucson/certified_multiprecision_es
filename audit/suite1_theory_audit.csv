@@ -1,0 +1,6 @@
+check,trials,violations
+Theorem 3.4 (O(N log N) two-tree oracle w/ ties & d_i=0),3000,0
+Lemma 4.5 (Nested common-threshold oracle),50000,0
+Theorem 5.1 (Exact Partition tangency reduction),6,0
+Proposition 6.6 (Bottleneck FPTAS on Partition & jump),7,0
+LT-MIOA (Exact active-core MILP outer-approximation),50,0

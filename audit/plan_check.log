@@ -1,0 +1,13 @@
+plan_100_0.1826_1.0.npz direct minus target 4.250766405533568e-13 sweep minus direct -3.83026943495679e-15 cost minus reported -2.3283064365386963e-10
+plan_100_0.3043_1.5.npz direct minus target 7.438494264988549e-15 sweep minus direct 7.216449660063518e-16 cost minus reported 2.3283064365386963e-10
+plan_20_0.0852_2.0.npz direct minus target -2.456368441983159e-15 sweep minus direct 9.950373858202965e-15 cost minus reported 9.313225746154785e-10
+plan_20_0.1533_1.0.npz direct minus target 2.42861286636753e-14 sweep minus direct 0.0 cost minus reported 2.9103830456733704e-11
+plan_50_0.0773_1.0.npz direct minus target -4.3576253716537394e-15 sweep minus direct -9.950373858202965e-15 cost minus reported 0.0
+plan_50_0.1391_1.0.npz direct minus target -1.4432899320127035e-15 sweep minus direct -1.762479051592436e-14 cost minus reported -1.1641532182693481e-10
+plan_50_0.1391_1.5.npz direct minus target 7.632783294297951e-15 sweep minus direct -1.9317880628477724e-14 cost minus reported 0.0
+plan_50_0.1391_2.0.npz direct minus target 4.4020342926387457e-14 sweep minus direct -9.658940314238862e-15 cost minus reported 0.0
+plan_50_0.2319_1.0.npz direct minus target -2.2176704916887502e-14 sweep minus direct -4.440892098500626e-16 cost minus reported 0.0
+requested, reference, realized 349426.3543426505 620293.4601240373 1194715.2378203755
+tail size 20 verified pilot cutoff 46.692239252714614 max omitted -10.91914615519742
+tail size 50 verified pilot cutoff 37.15203974535828 max omitted -10.91914615519742
+tail size 100 verified pilot cutoff 27.566559184760134 max omitted -10.91914615519742

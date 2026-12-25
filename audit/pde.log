@@ -1,0 +1,27 @@
+
+[Suite 2] Engine A: Dyadic-Cached Short Down-and-Out Put PDE Book (N=2000, m=50, p=1) ...
+  Pilot complete in 2.33s | True ES_m = 46.9469 | Initial W_m = 0.7729 -> Target eps = 0.1391
+CHECK pilot misses 6 empty 0 verified cutoff 37.15203974535828 largest omitted -10.91914615519742 IDs [ 172  312  376  794 1644 1710]
+CHECK Unscreened Uniform Width misses 6 empty 0 verified cutoff 37.698259824708806 largest omitted -10.91914615519742 IDs [ 172  312  376  794 1644 1710]
+CHECK Screened Equal Compute misses 6 empty 0 verified cutoff 37.698259824708806 largest omitted -10.91914615519742 IDs [ 172  312  376  794 1644 1710]
+CHECK Screened Power-Law + Cap Restore misses 6 empty 0 verified cutoff 37.698259824708806 largest omitted -10.91914615519742 IDs [ 172  312  376  794 1644 1710]
+CHECK Exact Active-Core LT-MIOA (HiGHS) misses 6 empty 0 verified cutoff 37.698259824708806 largest omitted -10.91914615519742 IDs [ 172  312  376  794 1644 1710]
+FINAL CHOICE original 169237.91578553358 91020.87498665268 requested 315472.1769777454 156149.30541258297
+CHECK adaptive misses 6 empty 0 verified cutoff 37.698259824708806 largest omitted -10.91914615519742 IDs [ 172  312  376  794 1644 1710]
+PAID 349426.35434265045 static 620293.4601240371 LB 620210.9975669364 cuts 4
+  * Unscreened Uniform Width               | ref=1856 (1855/1856) | PDE steps=151,142,400 (74.55x) | model=53,301,547.7 | ES cov=1
+  * Screened Equal Compute                 | ref=  54 (54/54    ) | PDE steps=  2,709,504 ( 1.34x) | model= 746,497.6 | ES cov=1
+  * Screened Power-Law + Cap Restore       | ref=  53 (53/53    ) | PDE steps=  1,889,280 ( 0.93x) | model= 690,410.8 | ES cov=1
+  * Exact Active-Core LT-MIOA (HiGHS)      | ref=  52 (52/52    ) | PDE steps=  2,027,520 ( 1.00x) | model= 620,293.5 | ES cov=1
+  * Adaptive Multi-Batch (Alg. 1, R=3)     | ref=  52 (52/52    ) | PDE steps=  1,548,288 ( 0.76x) | model=1,194,715.2 | ES cov=1
+
+[Suite 4] Running 9-Configuration Multi-Parameter Sensitivity Grid (N=2000) ...
+  * m= 20 (99.0%), eps/W0=0.18, p=1.0 | |K|= 21 | Unif= 188.3x, Eq=1.08x | Heur+ 4.26% | LT-MIOA gap=0.060% (1.22s)
+  * m= 50 (97.5%), eps/W0=0.18, p=1.0 | |K|= 54 | Unif=  85.9x, Eq=1.20x | Heur+11.31% | LT-MIOA gap=0.418% (15.76s)
+  * m=100 (95.0%), eps/W0=0.18, p=1.0 | |K|=105 | Unif=  33.5x, Eq=1.19x | Heur+ 2.70% | LT-MIOA gap=0.978% (17.63s)
+  * m= 50 (97.5%), eps/W0=0.10, p=1.0 | |K|= 54 | Unif=  79.5x, Eq=1.17x | Heur+13.42% | LT-MIOA gap=3.404% (16.72s)
+  * m= 50 (97.5%), eps/W0=0.30, p=1.0 | |K|= 54 | Unif=  97.0x, Eq=1.22x | Heur+13.92% | LT-MIOA gap=0.058% (6.88s)
+  * m= 50 (97.5%), eps/W0=0.18, p=1.5 | |K|= 54 | Unif= 136.8x, Eq=1.22x | Heur+16.18% | LT-MIOA gap=0.089% (4.68s)
+  * m= 50 (97.5%), eps/W0=0.18, p=2.0 | |K|= 54 | Unif= 237.6x, Eq=1.23x | Heur+21.67% | LT-MIOA gap=0.052% (4.88s)
+  * m= 20 (99.0%), eps/W0=0.10, p=2.0 | |K|= 21 | Unif= 479.2x, Eq=1.09x | Heur+ 8.79% | LT-MIOA gap=0.052% (0.86s)
+  * m=100 (95.0%), eps/W0=0.30, p=1.5 | |K|=105 | Unif=  51.6x, Eq=1.22x | Heur+ 2.92% | LT-MIOA gap=0.377% (15.00s)

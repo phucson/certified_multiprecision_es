@@ -1,0 +1,1 @@
+300 rational menu comparisons passed (8 budgets each)

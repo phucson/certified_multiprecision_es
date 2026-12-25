@@ -1,0 +1,7 @@
+
+[Suite 1] Running Theory & Audit Regression Suite ...
+  - Theorem 3.4 (O(N log N) two-tree oracle w/ ties & d_i=0): 3000 trials, 0 violations
+  - Lemma 4.5 (Nested common-threshold oracle): 50000 trials, 0 violations
+  - Theorem 5.1 (Exact Partition tangency reduction): 6 trials, 0 violations
+  - Proposition 6.6 (Bottleneck FPTAS on Partition & jump): 7 trials, 0 violations
+  - LT-MIOA (Exact active-core MILP outer-approximation): 50 trials, 0 violations

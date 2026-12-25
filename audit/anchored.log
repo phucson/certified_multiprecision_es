@@ -1,0 +1,10 @@
+[1, 5, 6] known optimum 18.0 returned work 18.0 bound 18.3
+[2, 3, 5, 8] known optimum 27.160690956597474 returned work 27.493591199565227 bound 28.0125
+[3, 3, 3, 3] known optimum 18.0 returned work 18.0 bound 18.45
+[2, 4, 5, 9] known optimum 30.146721410457673 returned work 30.37469387755102 bound 30.75
+[4, 6, 7, 9] known optimum 39.0 returned work 39.403081042188035 bound 40.4625
+[3, 5, 7, 11] known optimum 39.116370510396976 returned work 39.29155495924756 bound 40.4625
+free upper threshold, p 1 known optimum 6 bound 6.0
+free upper threshold, p 1/2 known optimum 2 bound 2.0625
+free upper threshold, p 3/2 known optimum 14 bound 14.625
+free upper threshold, p 2 known optimum 30 bound 30.0

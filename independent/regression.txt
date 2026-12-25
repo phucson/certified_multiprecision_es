@@ -1,0 +1,4 @@
+3000 corner / set / sweep comparisons passed
+300 rational menu comparisons passed (8 budgets each)
+All 30 numerical intervals overlap across the two formulations within 1e-6.
+Largest absolute gap 0.000970424801401748

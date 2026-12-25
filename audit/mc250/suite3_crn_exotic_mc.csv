@@ -1,0 +1,6 @@
+policy,mean_total_paths,mean_stage2_paths,rel_paths_vs_screened,mean_interval_width,empirical_coverage_pct
+Buffered Neyman Two-Stage (CRN),141333,13333,0.002,0.2855,50.0
+Buffered Neyman Two-Stage (Indep),141286,13286,0.002,0.2825,94.0
+Unscreened Uniform EB Width (CRN),58380136,58252136,1.0,0.3096,100.0
+Screened Power-Law + Cap Restore (CRN),58380136,58252136,1.0,0.3096,100.0
+Adaptive Multi-Batch Alg. 1 (CRN),14483770,14355770,0.248,0.3113,100.0

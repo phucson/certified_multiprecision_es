@@ -1,0 +1,10 @@
+Replications 400 checks 1200
+Buffered Neyman Two-Stage (CRN) 141637.7925 0.28360000816369857 0.365 max width 0.3147249021563854 coverage count 146
+Buffered Neyman Two-Stage (Indep) 141416.29 0.2817160952712647 0.965 max width 0.29343531825057534 coverage count 386
+Unscreened Uniform EB Width (CRN) 58487824.9325 0.3099257002340997 1.0 max width 0.34953036796640546 coverage count 400
+Screened Power-Law + Cap Restore (CRN) 58487824.9325 0.3099257002340997 1.0 max width 0.34953036796640546 coverage count 400
+Adaptive Multi-Batch Alg. 1 (CRN) 14515449.65 0.31141620486086274 1.0 max width 0.3163992102411317 coverage count 400
+static / adaptive 4.0293498543119535 saving 0.7518210043414663 paired delta-method MCSE 0.0004668722367833558 95% normal interval 0.7509059347573709 0.7527360739255616
+uniform empty final intervals 0.0 final rung scenario counts 0.0 unmet targets 0
+screened empty final intervals 0.0 final rung scenario counts 0.0 unmet targets 0
+adaptive empty final intervals 0.0 final rung scenario counts 0.0 unmet targets 0

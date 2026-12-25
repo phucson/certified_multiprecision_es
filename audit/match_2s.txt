@@ -1,0 +1,11 @@
+Table 2: MATCH
+Table 3: MATCH
+Table 4: MATCH
+Table 5: DIFFERS
+    m=50 eps=0.18 p=1.0 optimality gap: got 0.418%
+    m=100 eps=0.18 p=1.0 optimality gap: got 0.978%
+    m=50 eps=0.10 p=1.0 heuristic excess: paper 13.67, got 13.42
+    m=50 eps=0.10 p=1.0 optimality gap: got 3.404%
+    m=100 eps=0.30 p=1.5 heuristic excess: paper 3.14, got 2.92
+    m=100 eps=0.30 p=1.5 optimality gap: got 0.377%
+Table 6: MATCH

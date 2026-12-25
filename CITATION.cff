@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "Certified Expected Shortfall under Multi-Precision Valuation: replication code"
+version: 1.1.0
+date-released: 2026-12-25
+license: MIT
+authors:
+  - family-names: Nguyen
+    given-names: "Son P."
+    email: sonnp.3393@ueh.edu.vn
+    affiliation: "University of Economics Ho Chi Minh City, Vietnam"
+keywords:
+  - Expected Shortfall
+  - Conditional Value-at-Risk
+  - multi-precision optimization
+  - interval uncertainty
+  - mixed-integer outer-approximation

@@ -1,0 +1,6 @@
+policy,scenarios_refined,model_work,pde_node_steps,rel_steps,es_covered,brackets_valid
+Unscreened Uniform Width,1856,53301548,151142400,74.55,Yes,1855/1856
+Screened Equal Compute,54,746498,2709504,1.34,Yes,54/54
+Screened Power-Law + Cap Restore,53,690411,1889280,0.93,Yes,53/53
+Exact Active-Core LT-MIOA (HiGHS),52,620293,2027520,1.00,Yes,52/52
+"Adaptive Multi-Batch (Alg. 1, R=3)",52,1194715,1548288,0.76,Yes,52/52
