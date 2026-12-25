@@ -103,5 +103,6 @@ not rigorous bounds; Section 8.3 of the paper checks them against closed-form pr
 
 ## Citation and license
 
-Please cite the paper and this repository (see `CITATION.cff`). The code is released under the MIT
+Please cite the paper and this repository (see `CITATION.cff`). Version 1.1.0 is archived on Zenodo:
+[10.5281/zenodo.25635154](https://doi.org/10.5281/zenodo.25635154). The code is released under the MIT
 License. Contact: Son P. Nguyen, sonnp.3393@ueh.edu.vn

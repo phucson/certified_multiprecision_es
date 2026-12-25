@@ -5,6 +5,8 @@ title: "Certified Expected Shortfall under Multi-Precision Valuation: replicatio
 version: 1.1.0
 date-released: 2026-12-25
 license: MIT
+doi: 10.5281/zenodo.25635154
+repository-code: "https://github.com/phucson/certified_multiprecision_es"
 authors:
   - family-names: Nguyen
     given-names: "Son P."
